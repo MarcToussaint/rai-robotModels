@@ -1,6 +1,6 @@
 ## create standard base frame before including
 
-g1_base: { X: [0, 0, .79], multibody: true, multibody_fixedBase: false, multibody_gravity: true }
+g1_base: { X: [0, 0, .772], multibody: true, multibody_fixedBase: false, multibody_gravity: true }
 Include: <g1_29dof_conv.yml>
 Edit(pelvis g1_base): {}
 
